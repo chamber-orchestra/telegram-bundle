@@ -7,7 +7,7 @@
         "php": "^8.5",
         "doctrine/orm": "^3.0",
         "symfony/framework-bundle": "8.0.*",
-        "symfony/http-foundation": "8.0.*",
+        "symfony/http-foundation": "8.1.*",
         "symfony/http-client": "8.0.*",
         "symfony/messenger": "8.0.*",
         "symfony/rate-limiter": "8.0.*",
