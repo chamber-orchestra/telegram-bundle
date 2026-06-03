@@ -12,7 +12,7 @@
         "symfony/messenger": "8.0.*",
         "symfony/rate-limiter": "8.0.*",
         "symfony/twig-bundle": "8.0.*",
-        "symfony/translation": "8.0.*",
+        "symfony/translation": "8.1.*",
         "chamber-orchestra/doctrine-extensions-bundle": "8.0.*",
         "chamber-orchestra/doctrine-clock-bundle": "8.0.*"
     },
